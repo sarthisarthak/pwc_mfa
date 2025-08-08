@@ -1,4 +1,4 @@
-// File: /Users/sarthak/Downloads/mern-auth-app (1)/app/layout.tsx
+// File: /Users/sarthak/Downloads/pwc_mfa_hackathon/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

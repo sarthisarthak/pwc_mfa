@@ -1,4 +1,4 @@
-// File: /Users/sarthak/Downloads/mern-auth-app (1)/app/api/auth/[...nextauth]/route.ts
+// File: /Users/sarthak/Downloads/pwc_mfa_hackathon/app/api/auth/[...nextauth]/route.ts
 import * as entry from '../../../../../../app/api/auth/[...nextauth]/route.js'
 import type { NextRequest } from 'next/server.js'
 

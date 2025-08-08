@@ -1,4 +1,4 @@
-// File: /Users/sarthak/Downloads/mern-auth-app (1)/app/page.tsx
+// File: /Users/sarthak/Downloads/pwc_mfa_hackathon/app/page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

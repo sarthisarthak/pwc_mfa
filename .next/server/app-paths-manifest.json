@@ -1,11 +1,5 @@
 {
-  "/dashboard/page": "app/dashboard/page.js",
-  "/settings/security/page": "app/settings/security/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
   "/page": "app/page.js",
-  "/auth/signup/page": "app/auth/signup/page.js",
-  "/auth/signin/page": "app/auth/signin/page.js",
-  "/api/user/mfa-status/route": "app/api/user/mfa-status/route.js",
-  "/api/auth/mfa/enable/route": "app/api/auth/mfa/enable/route.js",
-  "/api/auth/mfa/disable/route": "app/api/auth/mfa/disable/route.js",
   "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js"
 }

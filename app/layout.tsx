@@ -9,7 +9,6 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "EduNetwork",
   description: "Complete authentication app with OTP verification and OAuth",
-  generator: "v0.dev",
 };
 
 export default function RootLayout({
